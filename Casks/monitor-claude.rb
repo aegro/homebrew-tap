@@ -1,6 +1,6 @@
 cask "monitor-claude" do
-  version "0.6.20"
-  sha256 "bdf5a2da50ee448238efcda0d359aea73772b0980b31b430c9a9fd950cb5036e"
+  version "0.6.21"
+  sha256 "bc7d8a49e69ba70b90c4f56e4c5f89d6c2907db5f6181792f9f8f8853d26e621"
 
   url "https://github.com/aegro/tool-claude-monitor-macos/releases/download/v#{version}/Monitor-Claude-#{version}.zip"
   name "Monitor Claude"
