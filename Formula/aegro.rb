@@ -3,8 +3,8 @@ class Aegro < Formula
 
   desc "CLI for Aegro agricultural management API"
   homepage "https://pypi.org/project/aegro/"
-  url "https://files.pythonhosted.org/packages/97/b3/cf2ec1d6021932a1645efd9f9a21d9e4d999f66899b32d2bd6527006a5fb/aegro-0.36.0.tar.gz"
-  sha256 "226cec809c10f1c7f03b7cb2753f8282809102ce4f8e7fc60edd3bad29df012b"
+  url "https://files.pythonhosted.org/packages/78/72/ef43fc7191aed9b5e9263a4d6b2de5a38e700f889436dba9d7cd8729bdd0/aegro-0.37.0.tar.gz"
+  sha256 "a8ed7a50d2acf9ed439b080796b2b621b8f57c177ed6874f17552fd2fbd3c257"
   license "MIT"
 
   depends_on "python@3.12"
